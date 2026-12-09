@@ -26,3 +26,4 @@ rec1= Rectangle(int(h), int(w))
 print(rec1.area())
 print(rec1.perimeter())
 print(rec1)
+
