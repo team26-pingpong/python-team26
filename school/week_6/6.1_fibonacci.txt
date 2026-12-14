@@ -1,0 +1,10 @@
+def ways(n, broken): 
+    if n == 0:
+        return 1
+    if n<0:
+        return 0
+    if n == broken:
+        return 0
+    return ways(n-1, broken) + ways(n-2, broken) + ways(n-3, broken)
+n, broken = input().split()
+print(ways(int(n), int(broken)))

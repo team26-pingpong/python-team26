@@ -1,0 +1,15 @@
+
+    Ankara,Ali,90,3
+Izmir,       Zeynep,   abc, 2
+Ankara,  Burak,75,0       
+
+
+Izmir,Cem, 85,2              
+Deniz,90,  3
+
+Bursa,Cem,80,3
+Istanbul,Ahmet,95,2
+Istanbul,Gamze,100,4
+ 
+Eskisehir , Derin, 95, , 3
+1231, 1231, 12312, 1231

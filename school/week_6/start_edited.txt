@@ -1,0 +1,12 @@
+def stars(n):
+    total = 0
+    if n < 2:
+        print("*")
+        return total + 1
+    print(n * "*")
+    total += stars(n - 1)
+    print(n * "*")
+    return total + 2 * n
+
+total = stars(int(input()))
+print("Total: ", total)

@@ -1,0 +1,6 @@
+LivingRoom,6,5
+Bedroom,4,3
+Kitchen,5,2
+Balcony,3,3
+Toilet,2,1
+Hallway,8,1
