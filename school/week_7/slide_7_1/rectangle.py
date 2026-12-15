@@ -24,9 +24,9 @@ class Rectangle:
         if not isinstance(value, (float, int)):
             raise TypeError("Value must be a float or int.")
         self.height = value
-    def area(self):
+    def get_area(self):
         return self.width * self.height
-    def perimeter(self):
+    def get_perimeter(self):
         return 2 * (self.width + self.height)
     def __str__(self):
-        return f"Width: {self.width}\nHeight: {self.height}"
+        return f"{self.width} {self.height}"

@@ -1,0 +1,10 @@
+LivingRoom,6,3
+Bedroom,4,3
+Kitchen,5,2
+Balcony,3,3
+Bathroom,2,1
+Hallway,8,1
+ChildRoom1,3,3
+ChildRoom2,3,3
+HomeOffice,4,3
+Garage,6,3
